@@ -137,18 +137,19 @@ WeatherPro is built on a foundation of modern, robust, and open-source technolog
     <td align="center"><strong>Interactive Map</strong></td>
   </tr>
   <tr>
-    <td><img src="[IMAGE_URL_OF_MAIN_DASHBOARD]" alt="Main Dashboard Screenshot" width="400"/></td>
-    <td><img src="[IMAGE_URL_OF_MAP]" alt="Map Screenshot" width="400"/></td>
+    <td><img src="0e7a8b09-38ad-42e2-be78-cac970b3d967.png" alt="Main Dashboard Screenshot" width="400"/></td>
+    <td><img src="0ca5f689-947a-45a1-8187-1f326ffcbf9a.png" alt="Map Screenshot" width="400"/></td>
   </tr>
   <tr>
     <td align="center"><strong>History & Comparison Chart</strong></td>
     <td align="center"><strong>Settings Modal</strong></td>
   </tr>
   <tr>
-    <td><img src="[IMAGE_URL_OF_CHART]" alt="History Chart Screenshot" width="400"/></td>
-    <td><img src="[IMAGE_URL_OF_SETTINGS]" alt="Settings Modal Screenshot" width="400"/></td>
+    <td><img src="7ceafa2c-1871-42dd-b22a-e100a59db4c2.png" alt="History Chart Screenshot" width="400"/></td>
+    <td><img src="43b09e1e-4cfe-4107-ad06-fa6ca62448e9.png" alt="Settings Modal Screenshot" width="400"/></td>
   </tr>
 </table>
+
 
 </details>
 
